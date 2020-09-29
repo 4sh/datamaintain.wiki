@@ -5,9 +5,8 @@ THIS IS A WORK IN PROGRESS
 For now, these drivers are available:
 * MongoDB
 
-If you want to add a new driver, please. Check the contribution guidelines.
+If you want to add a new driver, please start by check the contribution guidelines.
 
-Here are the different steps you will have to follow to implement a new driver:
 ## Create a new gradle module
 Create a new gradle module, named ```driver-<DBMS name>``` with the following tree view:
 ```
@@ -50,6 +49,10 @@ dependencies {
 Add your module in the ```settings.gradle.kts``` in the project root directory.
 
 ## Implement the drivers interfaces
+
+Your driver is what Datamaintain will use to communicate with your database management system (DBMS). To implement a driver, please implement the following classes:
+* [DatamaintainDriver](https://github.com/4sh/datamaintain/blob/dev/modules/core/src/main/kotlin/datamaintain/core/db/driver/DatamaintainDriver.kt)
+* [DatamaintainDriverConfig](https://github.com/4sh/datamaintain/blob/dev/modules/core/src/main/kotlin/datamaintain/core/db/driver/DatamaintainDriverConfig.kt)
 
 ## Add a sample
 
